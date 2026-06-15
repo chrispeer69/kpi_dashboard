@@ -1,0 +1,14 @@
+# To pull live data from Postgres instead of CSVs:
+# 1. Rename this file to connection.yaml (replacing the CSV one), or make a new source folder.
+# 2. Set type to postgres and fill credentials (use env vars, not literals).
+# 3. Add .sql query files in this folder; each becomes a table (e.g. monthly.sql).
+#
+# name: client_data
+# type: postgres
+# options:
+#   host: ${PG_HOST}
+#   port: 5432
+#   database: ${PG_DATABASE}
+#   user: ${PG_USER}
+#   password: ${PG_PASSWORD}
+#   schema: public
