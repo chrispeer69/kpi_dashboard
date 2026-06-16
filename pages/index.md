@@ -12,7 +12,7 @@ select min(month)::date as month from client_data.monthly
 ```
 
 <div class="report-meta">
-  <span class="report-meta__label">Prepared by Meridian Financial Advisors</span>
+  <span class="report-meta__label">Prepared by Hinerman Accounting</span>
   <span class="report-meta__period">Reporting period: <Value data={period_start} column=month fmt="mmm yyyy"/> – <Value data={latest} column=month fmt="mmm yyyy"/></span>
 </div>
 
@@ -154,7 +154,7 @@ order by amount desc
 
 <Details title="About this report">
 
-Prepared by Meridian Financial Advisors for client review. Figures shown are illustrative sample data — point the `client_data` source at the client's actuals to go live. All values are in USD unless noted. See the **Profit & Loss** and **Cash & Liquidity** pages for detail.
+Prepared by Hinerman Accounting for client review. Questions? Contact Danielle at [Danielle@HinermanAccounting.com](mailto:Danielle@HinermanAccounting.com). Figures shown are illustrative sample data — point the `client_data` source at the client's actuals to go live. All values are in USD unless noted. See the **Profit & Loss** and **Cash & Liquidity** pages for detail.
 
 </Details>
 

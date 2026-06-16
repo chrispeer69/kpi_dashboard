@@ -6,6 +6,6 @@
     <path d="M4 18 L13 11 L21 4" stroke="#f4b548" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
     <circle cx="21" cy="4" r="2.6" fill="#f4b548"/>
   </g>
-  <text x="34" y="20" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" letter-spacing="1.5" fill="#1a2733">MERIDIAN</text>
-  <text x="34" y="31" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="600" letter-spacing="3.2" fill="#5b7185">FINANCIAL ADVISORS</text>
+  <text x="34" y="20" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" letter-spacing="1.5" fill="#1a2733">HINERMAN</text>
+  <text x="34" y="31" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="600" letter-spacing="4.6" fill="#5b7185">ACCOUNTING</text>
 </svg>

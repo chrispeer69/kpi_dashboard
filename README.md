@@ -40,7 +40,7 @@ Expected columns:
 - **/cash-and-liquidity** — liquidity tiles, cash balance trend, monthly cash movement, receivables aging detail.
 
 ## Customize / re-brand
-- **Firm name & logo**: edit `static/logo.svg` (light) and `static/logo-dark.svg` (dark) — currently "Meridian Financial Advisors", a placeholder. Favicon is `static/favicon.svg`. The logos are wired into the sidebar/header via `pages/+layout.svelte`.
+- **Firm name & logo**: edit `static/logo.svg` (light) and `static/logo-dark.svg` (dark) — currently "Hinerman Accounting". Favicon is `static/favicon.svg`. The logos are wired into the sidebar/header via `pages/+layout.svelte`.
 - **Report header text** (e.g. "Prepared by …"): the `<div class="report-meta">` block at the top of each page in `pages/*.md`; its styling lives in `pages/+layout.svelte`.
 - **Colors**: `evidence.config.yaml` (theme.colors, colorPalettes).
 - **Add pages**: drop a new `.md` in `pages/` — nav is auto-generated.

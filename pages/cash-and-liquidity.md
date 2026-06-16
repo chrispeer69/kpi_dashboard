@@ -12,7 +12,7 @@ select min(month)::date as month from client_data.monthly
 ```
 
 <div class="report-meta">
-  <span class="report-meta__label">Meridian Financial Advisors · Cash</span>
+  <span class="report-meta__label">Hinerman Accounting · Cash</span>
   <span class="report-meta__period">Reporting period: <Value data={period_start} column=month fmt="mmm yyyy"/> – <Value data={latest} column=month fmt="mmm yyyy"/></span>
 </div>
 
