@@ -2,8 +2,9 @@
   "name": "kpi-dashboard",
   "version": "0.0.1",
   "scripts": {
-    "build": "evidence build",
+    "build": "npm run sources && evidence build",
     "build:strict": "evidence build:strict",
+    "start": "npx sirv-cli build --host 0.0.0.0 --port $PORT --single",
     "dev": "evidence dev --open /",
     "test": "evidence build",
     "sources": "evidence sources",
